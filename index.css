@@ -1142,3 +1142,114 @@ textarea {
 }
 
 }
+
+/* =================================
+   RESPONSIVE IMPROVEMENTS
+================================= */
+
+/* Prevent horizontal scrolling */
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Laptop and smaller desktops */
+@media (min-width: 769px) and (max-width: 1200px) {
+    .hero-container {
+        gap: 30px;
+        grid-template-columns: 1.1fr 0.9fr;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+}
+
+/* Tablets and mobile */
+@media (max-width: 768px) {
+    .container {
+        width: 92%;
+    }
+
+    .nav-container {
+        gap: 12px;
+    }
+
+    .nav-links {
+        max-width: 100%;
+        scrollbar-width: none;
+    }
+
+    .hero-container,
+    .about-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-grid,
+    .skills-grid,
+    .courses-grid,
+    .achievements-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-visual {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .hero-circle {
+        max-width: 220px;
+        max-height: 220px;
+    }
+
+    .hero-initials {
+        max-width: 205px;
+        max-height: 205px;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px, 10vw, 46px);
+    }
+
+    .section-heading h2,
+    .about-content h2 {
+        font-size: 28px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .project-card {
+        padding: 22px;
+    }
+
+    .timeline {
+        padding-left: 25px;
+    }
+}
